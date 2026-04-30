@@ -10,5 +10,7 @@ void UBaseGameInstance::SetPlayerAgentInfoFor(int PlayerControllerID, FSAgentInf
 FSAgentInfo& UBaseGameInstance::GetPlayerAgentInfoFor(int PlayerControllerID, bool& Result)
 {
 	Result = false;
-	return PlayerAgentInfo[PlayerControllerID];
+
+	static FSAgentInfo Dummy;
+	return Dummy;
 }
